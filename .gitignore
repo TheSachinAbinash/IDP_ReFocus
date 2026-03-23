@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large data files
+data_vision.zip
+data/
+
+# Large model files
+models/frozen_inference_graph.pb
+
+# Session data
+sessions/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+# Re:Focus PC Simulator — Python dependencies
+# Install: pip install -r requirements.txt
+
+# Core runtime (required)
+opencv-python>=4.8.0
+numpy>=1.24.0
+sounddevice>=0.4.6
+
+# Training — vision model (optional, needed for train/train_vision.py)
+# tensorflow>=2.12.0
+# tf2onnx>=1.14.0
+# onnx>=1.14.0
+
+# Training — audio model (optional, needed for train/train_audio.py)
+# scikit-learn>=1.3.0
+# soundfile>=0.12.1
+
+# Windows users only
+# msvc-runtime
